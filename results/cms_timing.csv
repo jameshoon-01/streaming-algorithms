@@ -1,0 +1,5 @@
+operation,events,seconds,events_per_second,baseline_seconds,algorithm_seconds,algorithm_events_per_second
+cms_update,1000209,2.3561,424528,0.3399,2.0162,496093
+cms_estimate,1000209,2.4087,415243,0.3399,2.0689,483461
+exact_dict_update,1000209,0.4417,2264334,0.3399,0.1018,9820981
+exact_dict_lookup,1000209,0.4033,2479974,0.3399,0.0634,15767438

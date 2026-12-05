@@ -1,0 +1,46 @@
+{
+  "events": 1000209,
+  "distinct_users": 6040,
+  "distinct_movies": 3706,
+  "distinct_pairs": 1000209,
+  "duplicate_pairs": 0,
+  "max_user_id": 6040,
+  "max_movie_id": 3952,
+  "pair_density": 0.0419,
+  "sorted_by_user_id": true,
+  "sorted_by_time": false,
+  "first_event": "2000-04-25 23:05:32 UTC",
+  "last_event": "2003-02-28 17:49:50 UTC",
+  "rating_counts": {
+    "1": 56174,
+    "2": 107557,
+    "3": 261197,
+    "4": 348971,
+    "5": 226310
+  },
+  "ratings_per_movie": {
+    "max": 3428,
+    "median": 123.5,
+    "mean": 269.9,
+    "min": 1
+  },
+  "ratings_per_user": {
+    "max": 2314,
+    "median": 96.0,
+    "mean": 165.6,
+    "min": 20
+  },
+  "movies_by_count": {
+    "1": 114,
+    "1-9": 446,
+    "10-99": 1241,
+    "100-999": 1812,
+    "1000+": 207
+  },
+  "share_of_events": {
+    "top_1_movie": 0.0034,
+    "top_10_movies": 0.028,
+    "top_100_movies": 0.1831,
+    "top_10_percent_of_movies": 0.4438
+  }
+}

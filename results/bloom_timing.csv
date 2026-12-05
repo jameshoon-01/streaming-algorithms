@@ -1,0 +1,5 @@
+operation,events,seconds,events_per_second,baseline_seconds,algorithm_seconds,algorithm_events_per_second
+bloom_insert,800167,1.7527,456538,0.3414,1.4113,566970
+bloom_query,1000209,2.1265,470365,0.4358,1.6907,591599
+exact_set_insert,800167,0.4973,1609136,0.3414,0.1559,5133102
+exact_set_query,1000209,0.5882,1700446,0.4358,0.1524,6561372

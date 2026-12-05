@@ -1,0 +1,4 @@
+structure,bytes,how,note
+bloom_filter,958706,비트 배열 크기(size_bytes),"m=7669648, k=7, tracemalloc 실측 959052"
+exact_set,73170905,tracemalloc 실측,문자열 키 800167개를 담은 파이썬 set
+dense_bitmap,2983760,계산값,(사용자 ID 최댓값 6040) x (영화 ID 최댓값 3952) 쌍마다 1비트. ID가 작은 정수라 가능한 정확한 방식

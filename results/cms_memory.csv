@@ -1,0 +1,4 @@
+structure,bytes,how,note
+count_min_sketch,54380,카운터 표 크기(size_bytes),"w=2719, d=5, tracemalloc 실측 55581"
+exact_dict,307505,tracemalloc 실측,키 3706개를 담은 파이썬 dict
+dense_array,15812,계산값,영화 ID(최댓값 3952)를 그대로 배열 위치로 쓰는 4바이트 카운터 배열. ID가 작은 정수라 가능한 정확한 방식

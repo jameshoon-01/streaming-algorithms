@@ -1,0 +1,14 @@
+# 데이터셋은 이용 조건상 재배포할 수 없어 저장소에 올리지 않는다
+data/*
+!data/.gitkeep
+
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.venv/
+venv/
+
+# --quick 실행 결과(동작 확인용)
+results/quick/
+figures/quick/
