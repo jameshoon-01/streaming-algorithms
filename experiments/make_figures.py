@@ -1,10 +1,8 @@
-"""결과 CSV(results/)로 보고서용 그래프(figures/)를 만든다.
+"""results/의 결과 CSV로 보고서에 넣을 그래프를 figures/에 그린다.
 
     python experiments/make_figures.py
 
-그래프 규칙: 한 그래프에 y축은 하나만 쓴다(단위가 다른 값은 칸을 나눈다).
-실측값은 파란 점, 이론값·기준선은 회색 선으로 그린다. seed를 바꿔 반복한 실험은
-평균을 점으로, 최소~최대를 세로선으로 표시한다.
+seed를 바꿔 반복한 실험은 평균을 점으로, 최소~최대를 세로선으로 표시했다.
 """
 import sys
 from pathlib import Path

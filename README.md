@@ -65,7 +65,9 @@ python experiments/make_figures.py     # 그래프 생성
 
 스트림은 `ratings.dat`에 기록된 순서 그대로 한 줄씩 읽습니다. 정답(ground truth)은 파이썬 `set`/`dict`로 따로 계산합니다.
 
-**Bloom Filter** — 원소는 (사용자, 영화) 쌍입니다. 스트림의 앞 80%를 넣고 전체 스트림으로 질의합니다.
+### Bloom Filter
+
+원소는 (사용자, 영화) 쌍입니다. 스트림의 앞 80%를 넣고 전체 스트림으로 질의합니다.
 앞 80%는 True가 정답, 넣지 않은 뒤 20%는 False가 정답입니다.
 
 | 실험 | 내용 | 결과 파일 |
@@ -75,7 +77,9 @@ python experiments/make_figures.py     # 그래프 생성
 | 해시 수 스윕 | 원소당 10비트 고정, 해시 수 1~16 | `bloom_hash_sweep.csv` |
 | 용량 초과 | 필터 크기 고정, 설계 용량의 4배까지 삽입 | `bloom_capacity.csv` |
 
-**Count-Min Sketch** — 스트림 전체에서 영화별 평가 횟수를 추정합니다.
+### Count-Min Sketch
+
+스트림 전체에서 영화별 평가 횟수를 추정합니다.
 
 | 실험 | 내용 | 결과 파일 |
 |---|---|---|
